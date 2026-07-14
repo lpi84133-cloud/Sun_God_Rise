@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Legacy adaptive-icon background (kept for old flutter_launcher_icons artefacts) -->
+    <color name="ic_launcher_background">#E8A54B</color>
+    <!--
+      Dark warm-amber background used by the adaptive launcher icon and the
+      Android 12+ splash screen.  The value is sampled from the darkest
+      shadow areas at the bottom corners of Icon.png so the colour blends
+      seamlessly with the art under any mask shape.
+    -->
+    <color name="launch_bg">#2E1A06</color>
+</resources>
